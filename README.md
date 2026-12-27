@@ -10,5 +10,6 @@ AI product engineer and entrepreneur. I build tools for people who ship with age
 **Elsewhere**
 - Blog: [scottmiller.io](https://scottmiller.io)
 - X: [@scottmillerio](https://x.com/scottmillerio)
+- LinkedIn: [linkedin.com/in/scottmillerio](https://www.linkedin.com/in/scottmillerio)
 
 Views here are my own.
